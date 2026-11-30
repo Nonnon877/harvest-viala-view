@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026/11/30 10:59",
+  "updatedAt": "2026/11/30 20:47",
   "homeFacility": "南紀田辺ホーム券",
   "homeTickets": 4,
   "mutualTickets": 1,
@@ -344,6 +344,22 @@
       "facility": "VIALA箱根翡翠",
       "date": "2026-12-30",
       "status": "few",
+      "room": "デラックス洋室(ビューバス)",
+      "pet": false,
+      "standardCapacity": 3,
+      "maxCapacity": 3,
+      "areaSqm": null,
+      "mutualPriceYen": 27000,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA箱根翡翠",
+      "date": "2026-12-30",
+      "status": "few",
       "room": "デラックス洋室(露天)",
       "pet": false,
       "standardCapacity": 3,
@@ -398,38 +414,6 @@
       "maxCapacity": 7,
       "areaSqm": null,
       "mutualPriceYen": 34700,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA箱根翡翠",
-      "date": "2026-12-30",
-      "status": "few",
-      "room": "ペット対応洋室",
-      "pet": true,
-      "standardCapacity": 2,
-      "maxCapacity": 2,
-      "areaSqm": null,
-      "mutualPriceYen": 20000,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA箱根翡翠",
-      "date": "2026-12-30",
-      "status": "few",
-      "room": "ペット対応洋室",
-      "pet": true,
-      "standardCapacity": 3,
-      "maxCapacity": 3,
-      "areaSqm": null,
-      "mutualPriceYen": 20000,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
@@ -558,22 +542,6 @@
       "maxCapacity": 5,
       "areaSqm": null,
       "mutualPriceYen": 19100,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA annex熱海伊豆山",
-      "date": "2027-01-01",
-      "status": "few",
-      "room": "デラックス洋室",
-      "pet": false,
-      "standardCapacity": 2,
-      "maxCapacity": 3,
-      "areaSqm": null,
-      "mutualPriceYen": 21200,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
@@ -824,22 +792,6 @@
       "facility": "VIALA箱根翡翠",
       "date": "2027-01-01",
       "status": "few",
-      "room": "デラックス洋室(ビューバス)",
-      "pet": false,
-      "standardCapacity": 3,
-      "maxCapacity": 3,
-      "areaSqm": null,
-      "mutualPriceYen": 27000,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA箱根翡翠",
-      "date": "2027-01-01",
-      "status": "few",
       "room": "デラックス和洋室(露天)",
       "pet": false,
       "standardCapacity": 5,
@@ -947,7 +899,7 @@
     {
       "facility": "VIALA annex軽井沢",
       "date": "2027-01-02",
-      "status": "available",
+      "status": "few",
       "room": "ファミリースイート和洋室",
       "pet": false,
       "standardCapacity": 3,
@@ -993,21 +945,6 @@
       "facility": "VIALA annex熱海伊豆山",
       "date": "2027-01-02",
       "status": "few",
-      "room": "デラックス和洋室",
-      "pet": false,
-      "standardCapacity": 2,
-      "maxCapacity": 4,
-      "areaSqm": null,
-      "mutualPriceYen": 21200,
-      "usableTickets": [
-        "相互利用券"
-      ],
-      "notes": "土曜日"
-    },
-    {
-      "facility": "VIALA annex熱海伊豆山",
-      "date": "2027-01-02",
-      "status": "few",
       "room": "ファミリー和洋室",
       "pet": false,
       "standardCapacity": 3,
@@ -1037,7 +974,7 @@
     {
       "facility": "VIALA鬼怒川渓翠",
       "date": "2027-01-02",
-      "status": "available",
+      "status": "few",
       "room": "デラックス洋室",
       "pet": false,
       "standardCapacity": 2,
@@ -1222,6 +1159,21 @@
       "pet": false,
       "standardCapacity": 2,
       "maxCapacity": 4,
+      "areaSqm": null,
+      "mutualPriceYen": 21200,
+      "usableTickets": [
+        "相互利用券"
+      ],
+      "notes": "土曜日"
+    },
+    {
+      "facility": "VIALA箱根湖悠",
+      "date": "2027-01-02",
+      "status": "few",
+      "room": "デラックス和洋室",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 5,
       "areaSqm": null,
       "mutualPriceYen": 21200,
       "usableTickets": [
@@ -1468,6 +1420,22 @@
       "maxCapacity": 6,
       "areaSqm": null,
       "mutualPriceYen": 33600,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA annex熱海伊豆山",
+      "date": "2027-01-03",
+      "status": "few",
+      "room": "デラックス洋室",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 3,
+      "areaSqm": null,
+      "mutualPriceYen": 21200,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
@@ -1814,22 +1782,6 @@
       "facility": "VIALA箱根翡翠",
       "date": "2027-01-03",
       "status": "few",
-      "room": "スタンダード洋室",
-      "pet": false,
-      "standardCapacity": 3,
-      "maxCapacity": 3,
-      "areaSqm": null,
-      "mutualPriceYen": 19500,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA箱根翡翠",
-      "date": "2027-01-03",
-      "status": "few",
       "room": "スタンダード和洋室",
       "pet": false,
       "standardCapacity": 5,
@@ -2070,22 +2022,6 @@
       "facility": "VIALA軽井沢 Retreat creek/garden",
       "date": "2027-01-04",
       "status": "few",
-      "room": "creekデラックス洋室/2F",
-      "pet": false,
-      "standardCapacity": 2,
-      "maxCapacity": 5,
-      "areaSqm": null,
-      "mutualPriceYen": 21200,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA軽井沢 Retreat creek/garden",
-      "date": "2027-01-04",
-      "status": "few",
       "room": "gardenファミリースイート2階建",
       "pet": false,
       "standardCapacity": 3,
@@ -2147,22 +2083,6 @@
       "notes": "通常日"
     },
     {
-      "facility": "VIALA annex熱海伊豆山",
-      "date": "2027-01-06",
-      "status": "few",
-      "room": "シグネチャースイート和洋室(プール)",
-      "pet": false,
-      "standardCapacity": 2,
-      "maxCapacity": 5,
-      "areaSqm": null,
-      "mutualPriceYen": 40900,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
       "facility": "VIALA鬼怒川渓翠",
       "date": "2027-01-06",
       "status": "few",
@@ -2188,22 +2108,6 @@
       "maxCapacity": 5,
       "areaSqm": 82,
       "mutualPriceYen": 21800,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA軽井沢 Retreat creek/garden",
-      "date": "2027-01-06",
-      "status": "few",
-      "room": "gardenシグスイート2階建",
-      "pet": false,
-      "standardCapacity": 2,
-      "maxCapacity": 5,
-      "areaSqm": null,
-      "mutualPriceYen": 46900,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
@@ -2252,22 +2156,6 @@
       "maxCapacity": 3,
       "areaSqm": null,
       "mutualPriceYen": 19500,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA箱根翡翠",
-      "date": "2027-01-06",
-      "status": "few",
-      "room": "スタンダード和洋室",
-      "pet": false,
-      "standardCapacity": 5,
-      "maxCapacity": 5,
-      "areaSqm": null,
-      "mutualPriceYen": 23900,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
@@ -2406,22 +2294,6 @@
       "facility": "VIALA annex熱海伊豆山",
       "date": "2027-01-07",
       "status": "few",
-      "room": "デラックス洋室",
-      "pet": false,
-      "standardCapacity": 2,
-      "maxCapacity": 3,
-      "areaSqm": null,
-      "mutualPriceYen": 21200,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA annex熱海伊豆山",
-      "date": "2027-01-07",
-      "status": "few",
       "room": "ファミリースイート和洋室",
       "pet": false,
       "standardCapacity": 3,
@@ -2502,12 +2374,12 @@
       "facility": "VIALA鬼怒川渓翠",
       "date": "2027-01-07",
       "status": "few",
-      "room": "ペット対応洋室 82㎡",
-      "pet": true,
+      "room": "デラックス和洋室",
+      "pet": false,
       "standardCapacity": 2,
       "maxCapacity": 5,
-      "areaSqm": 82,
-      "mutualPriceYen": 21800,
+      "areaSqm": null,
+      "mutualPriceYen": 21200,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
@@ -2523,6 +2395,22 @@
       "standardCapacity": 2,
       "maxCapacity": 3,
       "areaSqm": 101,
+      "mutualPriceYen": 39900,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA軽井沢 Retreat creek/garden",
+      "date": "2027-01-07",
+      "status": "few",
+      "room": "creekシグスイート洋104㎡/2F",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 3,
+      "areaSqm": 104,
       "mutualPriceYen": 39900,
       "usableTickets": [
         "南紀田辺ホーム券",
@@ -2678,6 +2566,22 @@
       "facility": "VIALA箱根湖悠",
       "date": "2027-01-07",
       "status": "few",
+      "room": "ジュニアスイート洋室",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 2,
+      "areaSqm": null,
+      "mutualPriceYen": 31000,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA箱根湖悠",
+      "date": "2027-01-07",
+      "status": "few",
       "room": "デラックス洋室",
       "pet": false,
       "standardCapacity": 2,
@@ -2716,22 +2620,6 @@
       "maxCapacity": 3,
       "areaSqm": null,
       "mutualPriceYen": 41900,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA箱根翡翠",
-      "date": "2027-01-07",
-      "status": "few",
-      "room": "スイート和洋室(露天)",
-      "pet": false,
-      "standardCapacity": 6,
-      "maxCapacity": 6,
-      "areaSqm": null,
-      "mutualPriceYen": 47500,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
@@ -3171,22 +3059,6 @@
       "notes": "通常日"
     },
     {
-      "facility": "VIALA箱根湖悠",
-      "date": "2027-01-08",
-      "status": "few",
-      "room": "デラックス和洋室",
-      "pet": false,
-      "standardCapacity": 2,
-      "maxCapacity": 5,
-      "areaSqm": null,
-      "mutualPriceYen": 21200,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
       "facility": "VIALA箱根翡翠",
       "date": "2027-01-08",
       "status": "few",
@@ -3196,22 +3068,6 @@
       "maxCapacity": 3,
       "areaSqm": null,
       "mutualPriceYen": 41900,
-      "usableTickets": [
-        "南紀田辺ホーム券",
-        "相互利用券"
-      ],
-      "notes": "通常日"
-    },
-    {
-      "facility": "VIALA箱根翡翠",
-      "date": "2027-01-08",
-      "status": "few",
-      "room": "スイート和洋室(露天)",
-      "pet": false,
-      "standardCapacity": 6,
-      "maxCapacity": 6,
-      "areaSqm": null,
-      "mutualPriceYen": 47500,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
@@ -3455,12 +3311,12 @@
       "facility": "VIALA annex熱海伊豆山",
       "date": "2027-01-09",
       "status": "few",
-      "room": "ファミリースイート和洋室",
+      "room": "ファミリー和洋室",
       "pet": false,
       "standardCapacity": 3,
-      "maxCapacity": 6,
+      "maxCapacity": 5,
       "areaSqm": null,
-      "mutualPriceYen": 33600,
+      "mutualPriceYen": 31000,
       "usableTickets": [
         "相互利用券"
       ],
@@ -3470,12 +3326,12 @@
       "facility": "VIALA annex熱海伊豆山",
       "date": "2027-01-09",
       "status": "few",
-      "room": "ファミリー和洋室",
-      "pet": false,
-      "standardCapacity": 3,
-      "maxCapacity": 5,
+      "room": "ペット対応洋室 [3･4]",
+      "pet": true,
+      "standardCapacity": 2,
+      "maxCapacity": 4,
       "areaSqm": null,
-      "mutualPriceYen": 31000,
+      "mutualPriceYen": 19100,
       "usableTickets": [
         "相互利用券"
       ],
@@ -3529,7 +3385,7 @@
     {
       "facility": "VIALA軽井沢 Retreat creek/garden",
       "date": "2027-01-09",
-      "status": "few",
+      "status": "available",
       "room": "creekデラックス洋室/1F",
       "pet": false,
       "standardCapacity": 2,
@@ -3954,6 +3810,22 @@
       "notes": "通常日"
     },
     {
+      "facility": "VIALA annex熱海伊豆山",
+      "date": "2027-01-10",
+      "status": "few",
+      "room": "ペット対応洋室 [3･4]",
+      "pet": true,
+      "standardCapacity": 2,
+      "maxCapacity": 4,
+      "areaSqm": null,
+      "mutualPriceYen": 19100,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
       "facility": "VIALA鬼怒川渓翠",
       "date": "2027-01-10",
       "status": "few",
@@ -4213,10 +4085,10 @@
       "facility": "VIALA箱根湖悠",
       "date": "2027-01-10",
       "status": "few",
-      "room": "デラックス洋室",
+      "room": "デラックス和洋室",
       "pet": false,
       "standardCapacity": 2,
-      "maxCapacity": 4,
+      "maxCapacity": 5,
       "areaSqm": null,
       "mutualPriceYen": 21200,
       "usableTickets": [
@@ -4405,12 +4277,140 @@
       "facility": "VIALA annex軽井沢",
       "date": "2027-01-11",
       "status": "few",
+      "room": "デラックス洋室",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 4,
+      "areaSqm": null,
+      "mutualPriceYen": 21200,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA annex軽井沢",
+      "date": "2027-01-11",
+      "status": "few",
+      "room": "デラックス和洋室",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 5,
+      "areaSqm": null,
+      "mutualPriceYen": 21200,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA annex軽井沢",
+      "date": "2027-01-11",
+      "status": "few",
       "room": "ファミリースイート和洋室",
       "pet": false,
       "standardCapacity": 3,
       "maxCapacity": 6,
       "areaSqm": null,
       "mutualPriceYen": 33600,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA annex軽井沢",
+      "date": "2027-01-11",
+      "status": "few",
+      "room": "ペット対応洋室",
+      "pet": true,
+      "standardCapacity": 2,
+      "maxCapacity": 5,
+      "areaSqm": null,
+      "mutualPriceYen": 19100,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA annex熱海伊豆山",
+      "date": "2027-01-11",
+      "status": "few",
+      "room": "ファミリースイート和洋室",
+      "pet": false,
+      "standardCapacity": 3,
+      "maxCapacity": 6,
+      "areaSqm": null,
+      "mutualPriceYen": 33600,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA軽井沢 Retreat creek/garden",
+      "date": "2027-01-11",
+      "status": "few",
+      "room": "creekデラックス洋室/2F",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 5,
+      "areaSqm": null,
+      "mutualPriceYen": 21200,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA軽井沢 Retreat creek/garden",
+      "date": "2027-01-11",
+      "status": "few",
+      "room": "gardenシグスイート2階建",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 5,
+      "areaSqm": null,
+      "mutualPriceYen": 46900,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA軽井沢 Retreat creek/garden",
+      "date": "2027-01-11",
+      "status": "few",
+      "room": "gardenファミリースイート2階建",
+      "pet": false,
+      "standardCapacity": 3,
+      "maxCapacity": 6,
+      "areaSqm": null,
+      "mutualPriceYen": 33600,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA箱根湖悠",
+      "date": "2027-01-13",
+      "status": "few",
+      "room": "デラックス洋室",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 4,
+      "areaSqm": null,
+      "mutualPriceYen": 21200,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
