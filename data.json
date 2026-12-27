@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026/12/27 22:31",
+  "updatedAt": "2026/12/28 3:56",
   "homeFacility": "南紀田辺ホーム券",
   "homeTickets": 4,
   "mutualTickets": 1,
@@ -590,6 +590,22 @@
       "maxCapacity": 6,
       "areaSqm": null,
       "mutualPriceYen": 38400,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA箱根湖悠",
+      "date": "2027-01-05",
+      "status": "few",
+      "room": "デラックス和洋室",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 5,
+      "areaSqm": null,
+      "mutualPriceYen": 25300,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
@@ -1646,6 +1662,22 @@
       "maxCapacity": 6,
       "areaSqm": null,
       "mutualPriceYen": 41500,
+      "usableTickets": [
+        "南紀田辺ホーム券",
+        "相互利用券"
+      ],
+      "notes": "通常日"
+    },
+    {
+      "facility": "VIALA箱根湖悠",
+      "date": "2027-01-10",
+      "status": "few",
+      "room": "ジュニアスイート洋室",
+      "pet": false,
+      "standardCapacity": 2,
+      "maxCapacity": 2,
+      "areaSqm": null,
+      "mutualPriceYen": 35400,
       "usableTickets": [
         "南紀田辺ホーム券",
         "相互利用券"
